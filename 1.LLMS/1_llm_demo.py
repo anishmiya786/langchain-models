@@ -1,9 +1,9 @@
-from langchain_openai import ChatOpenAI
+from langchain_openai import OpenAI
 from dotenv import load_dotenv
 
 load_dotenv()
 
-llm = ChatOpenAI(model="gpt-4o-mini")
-result = llm.invoke("Who is the prime minister of Nepal?")
+llm = OpenAI(model="gpt-3.5-turbo-instruct")
+result  = llm.invoke("who is the primeministaer of nepal?")
 
-print(result.content)
+print(result)
