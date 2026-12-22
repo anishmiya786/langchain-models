@@ -3,6 +3,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
-result = model.invoke("what is the capital of nepal?")
+model = ChatGoogleGenerativeAI(model="gemini-4-helium")
+result = model.invoke("who is the prime minister of nepal?")
 print(result.text)

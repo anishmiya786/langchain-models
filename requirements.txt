@@ -21,6 +21,9 @@ huggingface-hub
 # Environment Variable Management
 python-dotenv
 
+# Web Search
+ddgs
+
 # Machine Learning Utilities
 numpy
 scikit-learn
